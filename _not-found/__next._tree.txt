@@ -1,4 +1,4 @@
-:HL["/resume/_next/static/chunks/41sy10fyvexo-.css","style"]
+:HL["/resume/_next/static/chunks/0rne144e6moz_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ClVhDN6720z1r8b8lPLyA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"b2QL0oKiYx6UX0GGsQw5H","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
