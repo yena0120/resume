@@ -2,4 +2,4 @@
 :HL["https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap","style"]
 :HL["https://use.typekit.net/wag6xtb.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"pdao5wt_S_MlRUaGhVULR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"d6Z4UOvTCFv7b7kqTJxI6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
