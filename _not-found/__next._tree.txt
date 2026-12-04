@@ -1,4 +1,4 @@
 :HL["/resume/_next/static/chunks/2gj3c_aiz-f3h.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"onviRo-tjg7XjdvLuZHNa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9dZIihYrZJFgzXOD3fb7o","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
