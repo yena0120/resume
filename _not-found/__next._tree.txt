@@ -1,6 +1,6 @@
-:HL["/resume/_next/static/chunks/3tofh61p7h3a_.css","style"]
+:HL["/resume/_next/static/chunks/1lj8r9un-yukw.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap","style"]
 :HL["https://use.typekit.net/wag6xtb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"msw1sB1U9N_8DEi5qPBdj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"buzl4WFJETZVU6jh9OlyJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
